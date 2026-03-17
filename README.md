@@ -6,7 +6,8 @@ AI-powered resume analyzer with ATS scoring.
 - Resume upload (PDF)
 - ATS score
 - Strengths, weaknesses, suggestions
-- Smart ATS logic (no API)
+- Smart ATS logic
+
 
 ## Tech Stack
 - React
