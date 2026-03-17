@@ -1,0 +1,5 @@
+flask
+flask-cors
+python-dotenv
+pdfminer.six
+google-genai
